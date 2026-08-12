@@ -1,0 +1,2 @@
+# LogSentry uses only the Python standard library (Python 3.9+).
+# No third-party dependencies are required.
